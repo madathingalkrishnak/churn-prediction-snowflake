@@ -154,15 +154,20 @@ churn-prediction-snowflake/
 ## Tableau Dashboards
 
 ### Dashboard 1: Customer Churn Risk Overview
-- KPI cards (total customers, high-risk count, avg churn probability, revenue at risk)
-- Risk distribution by tier (bar chart)
-- Risk heatmap (plan type × contract type)
-- Churn probability vs. engagement score (scatter plot)
-- Geographic distribution (treemap by state)
 
-### Dashboard 2: Model Performance & Insights
-- Feature importance (horizontal bar chart)
-- Churn probability vs. support health score (scatter plot)
+KPI cards, risk distribution by tier, risk heatmap (plan type × contract type), churn probability vs. engagement score, and geographic distribution.
+
+![Churn Risk Overview](tableau/screenshots/churn-risk-overview.png)
+
+### Dashboard 2: High-Risk Customer Deep Dive
+
+![High Risk Customers](tableau/screenshots/churn-risk-high.png)
+
+### Dashboard 3: Model Performance & Insights
+
+Feature importance rankings and churn probability analysis across customer segments.
+
+![Model Performance & Insights](tableau/screenshots/model-performance-and-insights.png)
 
 ## Author
 
