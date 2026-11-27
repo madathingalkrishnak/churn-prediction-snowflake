@@ -1,0 +1,27 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Tableau
+*.twbx
+*.hyper
+*.tde
+
+# Data files
+*.csv
+*.xlsx
+
+# IDE
+.vscode/
+.idea/
+
+# Credentials
+*.pem
+*.key
+credentials.*
